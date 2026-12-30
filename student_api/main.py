@@ -1,3 +1,7 @@
+'''
+uvicorn student_api.main:app --reload
+'''
+
 from .database import SessionLocal, get_db
 from .models import Student
 from sqlalchemy.orm import Session
